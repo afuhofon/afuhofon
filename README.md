@@ -1,16 +1,21 @@
-## Hi there 👋
+# Afuh Ofon
 
-<!--
-**afuhofon/afuhofon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI automation projects and proof-of-work portfolio.
 
-Here are some ideas to get you started:
+I build practical automation and digital systems using tools including Make, Google Sheets, Claude, and Gemini, alongside websites, SEO, marketing, and IT support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proof of work
+
+- Website: https://gentlemans-global.pages.dev
+- Demo: https://gentlemans-global.pages.dev/demo
+
+The linked demo, including its clinic example, is a demonstration of approach and capability. It is not presented as client work, and no client results are claimed here.
+
+## Focus areas
+
+- AI automation workflows
+- Make and Google Sheets systems
+- Claude and Gemini assisted workflows
+- Websites and SEO
+- Marketing systems
+- IT support
